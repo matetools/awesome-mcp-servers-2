@@ -404,6 +404,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
 <br />
+- <img src="https://mate.tools/assets/img/mate.png" height="14" /> [matetools/mcp-server](https://github.com/matetools/mcp-server) - 27 utility tools for AI agents wrapping the free [mate.tools](https://mate.tools) API: hash (MD5-SHA512, SHA3, CRC32), base64/url encode-decode, slugify, sort-lines, regex (ReDoS-safe), text-diff, count-lines, case-convert (9 styles), lorem-ipsum, credit-card validation (Luhn+brand), JSON/XML/sitemap validation+parsing (SSRF-safe), JSON-to-CSV, password generator + strength scorer, color spaces with WCAG, stats, number-base (2..36 + Roman), finance-calc, aspect-ratio, timestamp, date-math, age-calc. Zero deps, no API key. `npx -y @mate-tools/mcp-server`
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
